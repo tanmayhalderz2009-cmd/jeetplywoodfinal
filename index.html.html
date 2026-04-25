@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jeet Plywood | Premium Interiors – Mukundapur, Kolkata</title>
+<meta name="description" content="Jeet Plywood – Your trusted source for premium plywood, laminates, hardware and interior materials in Mukundapur, Kolkata."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary":"#e6c364","primary-container":"#c9a84c","on-primary":"#3d2e00","on-primary-container":"#503d00","secondary":"#f4bb92","secondary-container":"#653d1e","on-secondary":"#4a280a","on-secondary-container":"#e1aa82","tertiary":"#cbc6bf","on-tertiary":"#32302b","background":"#131313","on-background":"#e5e2e1","surface":"#131313","on-surface":"#e5e2e1","surface-container":"#20201f","surface-container-low":"#1c1b1b","surface-container-high":"#2a2a2a","on-surface-variant":"#d0c5b2","outline":"#99907e","outline-variant":"#4d4637"},borderRadius:{DEFAULT:"0px",lg:"0px",xl:"0px",full:"9999px"},fontFamily:{serif:["Noto Serif","serif"],sans:["Inter","sans-serif"]}}}}
+</script>
+<style>
+*{box-sizing:border-box}
+body{background:#131313;color:#e5e2e1;font-family:'Inter',sans-serif;min-height:100dvh;overflow-x:hidden}
+.font-serif{font-family:'Noto Serif',serif}
+.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;font-family:'Material Symbols Outlined'}
+.page{display:none;min-height:100dvh;padding-top:80px}
+.page.active{display:block}
+#nav-overlay{position:fixed;inset:0;z-index:200;background:linear-gradient(rgba(20,20,20,0.97),rgba(20,20,20,0.99)),url(https://lh3.googleusercontent.com/aida-public/AB6AXuBY_mpj1h0wU11rYXqshp88LGGLoMcjBJzltm1tkhYlj3UfvEy6OzsfofKeDov4TPWUrfejF55A9pLlwpR221GgH-mgcnfGxCc3AHP3Lm6lpBV4RFfp66TKES18zIlepv1R0NsoWIJWq4JUQfCOC0XEmoQ6icM8ESx2gngVbVwO1OQRqVXKRDkFTPugtKkj6ac17ztETib54NP2gyki7fhB4hgjY_jk1r6kBAjm7g1jY0QynS5K7SSn3noP73R4NJA7oHdy7e00u1o) center/cover;opacity:0;pointer-events:none;transition:opacity 0.4s ease;display:flex;flex-direction:column}
+#nav-overlay.open{opacity:1;pointer-events:all}
+.hero-bg{background:linear-gradient(to right,rgba(19,19,19,0.93),rgba(19,19,19,0.35)),url(https://lh3.googleusercontent.com/aida-public/AB6AXuDpP0dbTAZDhTxWLfvGeR5A3hjtWtjfymkXM8y7-V7-dla93bveJmR87ooXx2gpqxYKLuKTDOQ68Sn9Y1u08rpuVSWr-CQ4q4nEX6sZg4FaMvd43bqEAx_knsaIb1En5WpGwXIr-nrp7627bmpqP8hafb06n0mgSdfYNroA1xVpb1Z7T0Pm63mm3QbHTEhRYYA6CZvVTqLipSN1CNe8-tL6t3yM3nY91665vVPsuN658y52YTFzsnZG6GF2Oh85CTvGmT5htUMONzE) center/cover no-repeat}
+@keyframes scroll-infinite{0%{transform:translateX(0)}100%{transform:translateX(calc(-300px * 4 - 1.5rem * 4))}}
+.carousel-track{display:flex;gap:1.5rem;animation:scroll-infinite 30s linear infinite;width:max-content}
+.carousel-track:hover{animation-play-state:paused}
+.carousel-container{overflow-x:hidden}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease}
+.reveal.visible{opacity:1;transform:none}
+.wood-gradient{background:linear-gradient(to top,rgba(26,26,26,0.9) 0%,rgba(26,26,26,0) 100%)}
+</style>
+</head>
+<body>
+
+<!-- FIXED TOPBAR -->
+<header id="topbar" class="fixed w-full top-0 z-50 bg-[#1A1A1A] border-b border-[#8B5E3C]/30 transition-all duration-300">
+  <div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+    <div class="flex items-center gap-4">
+      <button onclick="openNav()" aria-label="Open menu" class="flex items-center gap-3 group">
+        <span class="material-symbols-outlined text-[#C9A84C] group-hover:scale-110 transition-transform">menu</span>
+      </button>
+      <button onclick="showPage('home')" class="text-2xl font-serif font-bold text-[#C9A84C] tracking-[0.2em] uppercase hover:opacity-80 transition-opacity">JEET PLYWOOD</button>
+    </div>
+    <nav class="hidden md:flex gap-10 items-center">
+      <button onclick="showPage('home')" class="nav-link font-serif tracking-widest uppercase text-sm text-[#F5F5F5]/80 hover:text-[#C9A84C] transition-colors duration-300">Home</button>
+      <button onclick="showPage('products')" class="nav-link font-serif tracking-widest uppercase text-sm text-[#F5F5F5]/80 hover:text-[#C9A84C] transition-colors duration-300">Collection</button>
+      <button onclick="showPage('about')" class="nav-link font-serif tracking-widest uppercase text-sm text-[#F5F5F5]/80 hover:text-[#C9A84C] transition-colors duration-300">Legacy</button>
+    </nav>
+    <div class="flex items-center gap-4">
+      <span class="material-symbols-outlined text-[#C9A84C] cursor-pointer hover:scale-110 transition-transform">search</span>
+    </div>
+  </div>
+</header>
+
+<!-- NAVIGATION OVERLAY -->
+<nav id="nav-overlay" role="dialog" aria-modal="true" aria-label="Main navigation">
+  <div class="flex justify-between items-center px-6 md:px-12 py-8">
+    <span class="text-xl font-serif font-bold text-[#C9A84C] tracking-[0.2em] uppercase">JEET PLYWOOD</span>
+    <button onclick="closeNav()" aria-label="Close menu" class="text-[#C9A84C] hover:text-white transition-colors p-2">
+      <span class="material-symbols-outlined text-4xl">close</span>
+    </button>
+  </div>
+  <div class="flex-1 flex flex-col justify-center px-8 md:px-24 pb-12">
+    <ul class="space-y-6">
+      <li><button onclick="showPage('home');closeNav()" class="group flex items-baseline gap-4"><span class="text-[10px] font-sans text-[#99907e]">01</span><span class="font-serif text-4xl md:text-6xl text-[#e5e2e1]/70 group-hover:text-[#C9A84C] transition-all duration-500">Home</span></button></li>
+      <li><button onclick="showPage('products');closeNav()" class="group flex items-baseline gap-4"><span class="text-[10px] font-sans text-[#C9A84C]">02</span><span class="font-serif text-4xl md:text-6xl text-[#C9A84C] font-bold group-hover:scale-105 transition-all duration-500 origin-left block">Collections</span></button></li>
+      <li><button onclick="showPage('about');closeNav()" class="group flex items-baseline gap-4"><span class="text-[10px] font-sans text-[#C9A84C]">03</span><span class="font-serif text-4xl md:text-6xl text-[#C9A84C] font-bold group-hover:scale-105 transition-all duration-500 origin-left block">Our Legacy</span></button></li>
+      <li><button onclick="showPage('home');setTimeout(()=>document.getElementById('contact-section').scrollIntoView({behavior:'smooth'}), 100);closeNav()" class="group flex items-baseline gap-4"><span class="text-[10px] font-sans text-[#99907e]">04</span><span class="font-serif text-4xl md:text-6xl text-[#e5e2e1]/70 group-hover:text-[#C9A84C] transition-all duration-500">Contact</span></button></li>
+    </ul>
+  </div>
+  <div class="px-8 md:px-24 py-12 border-t border-[#4d4637]/30 grid grid-cols-1 md:grid-cols-3 gap-8 items-end">
+    <div class="space-y-2"><p class="text-xs tracking-[0.15em] text-[#C9A84C] mb-4 uppercase">Inquiries</p><p class="text-sm text-[#e5e2e1]/60">sales@jeetplywood.com</p><p class="text-sm text-[#e5e2e1]/60">+91 33 2426 0000</p></div>
+    <div class="hidden md:block space-y-2"><p class="text-xs tracking-[0.15em] text-[#C9A84C] mb-4 uppercase">Headquarters</p><p class="text-sm text-[#e5e2e1]/60">Mukundapur Main Road,<br/>Kolkata, West Bengal 700099</p></div>
+    <div class="text-right"><p class="text-[10px] tracking-[0.3em] text-[#99907e] uppercase">JEET PLYWOOD © 2025</p></div>
+  </div>
+</nav>
+
+<!-- HOME PAGE -->
+<div id="home" class="page active" style="padding-top:0;">
+  <!-- Hero Section -->
+  <section class="relative h-screen flex items-center overflow-hidden hero-bg reveal">
+    <div class="max-w-7xl mx-auto w-full z-10 px-6 flex flex-col items-center text-center md:items-start md:text-left">
+      <div class="max-w-2xl">
+        <span class="text-xs font-semibold tracking-[0.3em] text-[#e6c364] uppercase mb-4 block">Excellence in Timber</span>
+        <h2 class="font-serif text-[48px] md:text-[64px] font-bold text-[#e5e2e1] mb-8 leading-[1.1] tracking-[-0.02em]">Quality Materials.<br/>Lasting Spaces.</h2>
+        <p class="text-lg text-[#d0c5b2] max-w-lg mb-12 md:mb-20 mx-auto md:mx-0 leading-[1.6]">Your trusted source for premium interiors in Mukundapur. We provide the raw materials for refined living.</p>
+        <div class="flex flex-col md:flex-row gap-4 md:gap-8 w-full md:w-auto">
+          <button onclick="showPage('products')" class="bg-[#c9a84c] text-[#503d00] font-medium text-sm px-10 py-5 uppercase tracking-[0.05em] hover:brightness-110 transition-all w-full md:w-auto">Explore Collections</button>
+          <button onclick="showPage('about')" class="border border-[#8B5E3C] text-[#e5e2e1] font-medium text-sm px-10 py-5 uppercase tracking-[0.05em] hover:bg-[#8B5E3C]/10 transition-all w-full md:w-auto">Our Legacy</button>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-[#131313] to-transparent"></div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="bg-[#131313] py-20 relative overflow-hidden reveal">
+    <div class="max-w-7xl mx-auto px-8 relative z-10">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+        <div class="max-w-xl">
+          <span class="text-xs font-semibold tracking-[0.15em] text-[#e6c364] uppercase mb-2 block">Mastery & Method</span>
+          <h3 class="font-serif text-[48px] font-semibold text-[#e5e2e1] leading-[1.2]">Curated Services</h3>
+        </div>
+        <p class="text-base text-[#d0c5b2] max-w-xs border-l border-[#8B5E3C]/30 pl-6 leading-[1.6]">From raw veneer selection to structural precision, we offer bespoke solutions for the modern architect.</p>
+      </div>
+      <div class="carousel-container cursor-grab active:cursor-grabbing select-none">
+        <div class="carousel-track py-4">
+          <div class="bg-[#242424] border border-[#8B5E3C]/20 p-8 group hover:border-[#e6c364]/50 transition-all duration-500 w-[300px] flex-shrink-0">
+            <div class="mb-8 text-[#e6c364] group-hover:scale-110 transition-transform duration-500 origin-left"><span class="material-symbols-outlined text-4xl">architecture</span></div>
+            <h4 class="font-serif text-xl font-medium text-[#F5F5F5] mb-4">Custom Woodwork</h4>
+            <p class="text-base text-stone-400 leading-[1.6]">Tailored plywood solutions for specific structural requirements and aesthetic visions.</p>
+          </div>
+          <div class="bg-[#242424] border border-[#8B5E3C]/20 p-8 group hover:border-[#e6c364]/50 transition-all duration-500 w-[300px] flex-shrink-0">
+            <div class="mb-8 text-[#e6c364] group-hover:scale-110 transition-transform duration-500 origin-left"><span class="material-symbols-outlined text-4xl">chair</span></div>
+            <h4 class="font-serif text-xl font-medium text-[#F5F5F5] mb-4">Bespoke Furniture</h4>
+            <p class="text-base text-stone-400 leading-[1.6]">Collaborating with designers to create heirloom pieces using our premium grade teak and marine ply.</p>
+          </div>
+          <div class="bg-[#242424] border border-[#8B5E3C]/20 p-8 group hover:border-[#e6c364]/50 transition-all duration-500 w-[300px] flex-shrink-0">
+            <div class="mb-8 text-[#e6c364] group-hover:scale-110 transition-transform duration-500 origin-left"><span class="material-symbols-outlined text-4xl">home_work</span></div>
+            <h4 class="font-serif text-xl font-medium text-[#F5F5F5] mb-4">Home Renovation</h4>
+            <p class="text-base text-stone-400 leading-[1.6]">Premium material sourcing for comprehensive interior overhauls and luxury residential projects.</p>
+          </div>
+          <div class="bg-[#242424] border border-[#8B5E3C]/20 p-8 group hover:border-[#e6c364]/50 transition-all duration-500 w-[300px] flex-shrink-0">
+            <div class="mb-8 text-[#e6c364] group-hover:scale-110 transition-transform duration-500 origin-left"><span class="material-symbols-outlined text-4xl">handyman</span></div>
+            <h4 class="font-serif text-xl font-medium text-[#F5F5F5] mb-4">Precision Craft</h4>
+            <p class="text-base text-stone-400 leading-[1.6]">Expert cutting and finishing services ensuring every panel meets rigorous quality standards.</p>
+          </div>
+          <!-- Duplicates for infinite loop -->
+          <div class="bg-[#242424] border border-[#8B5E3C]/20 p-8 group hover:border-[#e6c364]/50 transition-all duration-500 w-[300px] flex-shrink-0">
+            <div class="mb-8 text-[#e6c364] group-hover:scale-110 transition-transform duration-500 origin-left"><span class="material-symbols-outlined text-4xl">architecture</span></div>
+            <h4 class="font-serif text-xl font-medium text-[#F5F5F5] mb-4">Custom Woodwork</h4>
+            <p class="text-base text-stone-400 leading-[1.6]">Tailored plywood solutions for specific structural requirements and aesthetic visions.</p>
+          </div>
+          <div class="bg-[#242424] border border-[#8B5E3C]/20 p-8 group hover:border-[#e6c364]/50 transition-all duration-500 w-[300px] flex-shrink-0">
+            <div class="mb-8 text-[#e6c364] group-hover:scale-110 transition-transform duration-500 origin-left"><span class="material-symbols-outlined text-4xl">chair</span></div>
+            <h4 class="font-serif text-xl font-medium text-[#F5F5F5] mb-4">Bespoke Furniture</h4>
+            <p class="text-base text-stone-400 leading-[1.6]">Collaborating with designers to create heirloom pieces using our premium grade teak and marine ply.</p>
+          </div>
+          <div class="bg-[#242424] border border-[#8B5E3C]/20 p-8 group hover:border-[#e6c364]/50 transition-all duration-500 w-[300px] flex-shrink-0">
+            <div class="mb-8 text-[#e6c364] group-hover:scale-110 transition-transform duration-500 origin-left"><span class="material-symbols-outlined text-4xl">home_work</span></div>
+            <h4 class="font-serif text-xl font-medium text-[#F5F5F5] mb-4">Home Renovation</h4>
+            <p class="text-base text-stone-400 leading-[1.6]">Premium material sourcing for comprehensive interior overhauls and luxury residential projects.</p>
+          </div>
+          <div class="bg-[#242424] border border-[#8B5E3C]/20 p-8 group hover:border-[#e6c364]/50 transition-all duration-500 w-[300px] flex-shrink-0">
+            <div class="mb-8 text-[#e6c364] group-hover:scale-110 transition-transform duration-500 origin-left"><span class="material-symbols-outlined text-4xl">handyman</span></div>
+            <h4 class="font-serif text-xl font-medium text-[#F5F5F5] mb-4">Precision Craft</h4>
+            <p class="text-base text-stone-400 leading-[1.6]">Expert cutting and finishing services ensuring every panel meets rigorous quality standards.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Material Showcase -->
+  <section class="bg-[#131313] py-20 reveal">
+    <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-7 relative">
+        <div class="aspect-[4/5] bg-[#20201f] overflow-hidden">
+          <img alt="wood grain texture" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpatsTyXEd89na0iigueNyuX1o01FNESWKHx2UT_L6ZC3yWeQ7f9HmaHJRPfZL2mJWT2UEIwGmzBa_l9U1T9QXscWYGEI0DR-FXnWV3q_HhYji77B3oQ1I-yCwSTLixVlYGWynmsPJfR78kgRTOn9V1lPiqsvB1U3CD1FKZRnASTpfZRpJfNLeKkX1zSsorI5yFKrR5HlLfjH43FwYppa3gFqG1ZjtaVQwukJS1Pa-cRYH6vuLTYPC-4kgcGGzAt9NrFV8P-q3le8"/>
+        </div>
+        <div class="absolute -bottom-12 -right-12 hidden lg:block w-64 h-64 border border-[#e6c364]/20 bg-[#131313]/80 backdrop-blur-md p-8">
+          <p class="text-xs font-semibold tracking-[0.15em] text-[#e6c364] mb-4 uppercase">Grade A+ Certified</p>
+          <p class="text-sm text-stone-400 leading-[1.6]">Every sheet is inspected for grain consistency and moisture resistance before leaving our Mukundapur facility.</p>
+        </div>
+      </div>
+      <div class="md:col-span-5 md:pl-12">
+        <span class="text-xs font-semibold tracking-[0.15em] text-[#e6c364] uppercase mb-2 block">The Material Difference</span>
+        <h3 class="font-serif text-[48px] font-semibold mb-8 leading-[1.2]">Raw Beauty, Engineered Strength.</h3>
+        <p class="text-base text-[#d0c5b2] mb-8 leading-[1.6]">Our collections feature sustainably sourced veneers that celebrate the organic imperfections of wood, reinforced with industry-leading adhesives for lifetime durability.</p>
+        <ul class="space-y-4 mb-20">
+          <li class="flex items-center gap-4 text-sm uppercase tracking-widest text-[#F5F5F5]"><span class="w-8 h-[1px] bg-[#e6c364]"></span> Termite Proof Technology</li>
+          <li class="flex items-center gap-4 text-sm uppercase tracking-widest text-[#F5F5F5]"><span class="w-8 h-[1px] bg-[#e6c364]"></span> Zero Warp Guarantee</li>
+          <li class="flex items-center gap-4 text-sm uppercase tracking-widest text-[#F5F5F5]"><span class="w-8 h-[1px] bg-[#e6c364]"></span> Eco-Conscious Sourcing</li>
+        </ul>
+        <button onclick="showPage('products')" class="inline-block border-b border-[#e6c364] text-[#e6c364] pb-2 font-medium text-sm uppercase tracking-[0.2em] hover:text-white hover:border-white transition-all">View All Grades</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section id="contact-section" class="relative bg-gradient-to-br from-[#1A1A1A] to-[#242424] py-20 px-6 reveal">
+    <div class="max-w-5xl mx-auto border border-[#8B5E3C]/20 bg-[#1A1A1A]/50 backdrop-blur-sm p-12 md:p-20 relative overflow-hidden">
+      <div class="absolute top-0 right-0 p-8 opacity-10"><span class="material-symbols-outlined text-[160px]">location_on</span></div>
+      <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="font-serif text-[48px] font-semibold text-[#e5e2e1] mb-6 leading-[1.2]">Connect With Our Specialists</h2>
+          <p class="text-lg text-[#d0c5b2] mb-12">Visit our flagship showroom to experience the tactile quality of our collection first-hand.</p>
+          <div class="space-y-8">
+            <div class="flex items-start gap-6">
+              <span class="material-symbols-outlined text-[#e6c364] mt-1" style="font-variation-settings: 'FILL' 1;">location_on</span>
+              <div>
+                <h4 class="text-xs font-semibold tracking-[0.15em] text-[#e6c364] uppercase mb-2">Location</h4>
+                <p class="text-base text-[#e5e2e1]">Mukundapur Branch, Kolkata</p>
+                <p class="text-stone-500 text-sm mt-1">Near Metro Cash & Carry, 700099</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-6">
+              <span class="material-symbols-outlined text-[#e6c364] mt-1">schedule</span>
+              <div>
+                <h4 class="text-xs font-semibold tracking-[0.15em] text-[#e6c364] uppercase mb-2">Showroom Hours</h4>
+                <p class="text-base text-[#e5e2e1]">Mon - Sat: 10:00 AM - 8:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col gap-6">
+          <div class="p-8 border border-[#8B5E3C]/30 bg-[#131313] shadow-2xl">
+            <div class="w-full h-48 bg-[#20201f] mb-8 relative">
+              <img class="w-full h-full object-cover grayscale opacity-50" alt="Map" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLTq-k2d7r4FaCHv-CuyJzkbUhoh4VhWJcV_kDYLXeyIq790UUYM6xKeZIhMXSnTVVggXkALmqaa56WJswyLho88zPYhT8wqTmJfGjwma8wdgcyjTqxxC9HLdW87t10nXC_34pSG1y8osHH1LLvU-SCguXY-4EaUqHZ9z4cpLe2zddj9kwDi7nOB-0PnTO3HGIn4NEzYpp17Xx_EdV38D6CTjT2hp0eHcc5PejCQEGKgBWcR4zEspdAJwBwhgQPV2BWhWGIbTRv-A"/>
+              <div class="absolute inset-0 flex items-center justify-center"><span class="material-symbols-outlined text-[#e6c364] text-5xl animate-bounce">location_on</span></div>
+            </div>
+            <a class="flex items-center justify-center gap-3 bg-[#25D366] text-white py-5 px-8 font-medium text-sm uppercase tracking-[0.2em] hover:opacity-90 transition-opacity" href="https://wa.me/9100000000" target="_blank">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.588-5.946 0-6.556 5.332-11.891 11.893-11.891 3.181 0 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.481 8.403 0 6.556-5.332 11.891-11.891 11.891-2.007 0-3.974-.509-5.711-1.473l-6.284 1.691zm6.736-4.237c1.551.921 3.255 1.408 5.001 1.408 5.533 0 10.038-4.503 10.038-10.034 0-2.686-1.044-5.212-2.94-7.108-1.897-1.897-4.422-2.942-7.097-2.942-5.534 0-10.038 4.503-10.038 10.033 0 2.052.628 4.056 1.815 5.765l-.991 3.62 3.71-.998c1.53.834 3.252 1.267 4.985 1.267zM17.391 14.12c-.274-.137-1.62-.8-1.87-.891-.249-.091-.431-.137-.613.137-.182.274-.707.891-.866 1.072-.158.182-.318.205-.592.068-.274-.137-1.157-.426-2.203-1.359-.815-.727-1.365-1.625-1.524-1.899-.159-.274-.017-.422.12-.558.123-.123.274-.318.41-.477.137-.159.182-.273.273-.455.091-.182.046-.341-.023-.477-.068-.137-.613-1.477-.839-2.023-.22-.53-.446-.457-.613-.466-.159-.009-.34-.009-.523-.009-.182 0-.477.068-.727.341-.249.273-.954.932-.954 2.273s.977 2.636 1.114 2.818c.137.182 1.92 2.931 4.651 4.113.649.28 1.157.448 1.552.573.652.208 1.246.179 1.715.109.523-.078 1.62-.663 1.848-1.301.228-.638.228-1.185.159-1.301-.069-.114-.249-.182-.524-.319z"/></svg>
+              CHAT ON WHATSAPP
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PRODUCTS PAGE -->
+<div id="products" class="page">
+  <div class="px-6 md:px-16 pt-32 pb-20 max-w-screen-2xl mx-auto">
+    <div class="mb-20 reveal">
+      <p class="text-xs font-semibold tracking-[0.15em] text-[#e6c364] uppercase mb-2">The Master Inventory</p>
+      <h1 class="font-serif text-[64px] font-bold text-[#e5e2e1] mb-8 leading-[1.1]">Raw Refinement</h1>
+      <div class="w-24 h-1 bg-[#c9a84c] mb-8"></div>
+      <p class="text-lg text-[#d0c5b2] max-w-2xl leading-[1.6]">Explore our curated selection of high-end materials designed for architectural excellence and bespoke interior craftsmanship.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="group relative bg-[#242424] border border-[#8B5E3C]/30 overflow-hidden transition-transform duration-300 reveal">
+        <div class="aspect-[4/5] w-full overflow-hidden">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANyZFAlU6-aQF2Y7jnNeKsizJBPethp3Ih7972wW8m3L_utryyZ8Y0_kHTBswIIHffXs5TRp0Zg50bRoNKPZegbz2yYU1TtdAzBvG6PZyX2xwHXqdY1BGwCldaZRzI5jzF0PH5-Jmdoixi2mXwcV1ztz0hqJ4fA4aIpIs26fnrtvGSeqgyX5BRslbocgZlgOv8reKoxxWpcx1Tx4p0OKkovWTZub9O2n8Lg45xvh80geedY6cOq4yXHGpJF58YaFTET9zirndOOwU"/>
+        </div>
+        <div class="absolute inset-0 wood-gradient flex flex-col justify-end p-8">
+          <h3 class="font-serif text-[32px] font-medium text-[#F5F5F5] mb-2 uppercase">Plywood</h3>
+          <div class="w-12 h-0.5 bg-[#C9A84C] group-hover:w-24 transition-all duration-500"></div>
+          <p class="mt-4 text-sm text-[#d0c5b2] opacity-0 group-hover:opacity-100 transition-opacity duration-500">Marine-grade durability with aesthetic perfection.</p>
+        </div>
+      </div>
+      <div class="group relative bg-[#242424] border border-[#8B5E3C]/30 overflow-hidden transition-transform duration-300 reveal">
+        <div class="aspect-[4/5] w-full overflow-hidden">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3UiIDskiU7QiJWEvUim7Nv5HTFLIXvhDLRoUI28uMDTpCPF7xakhFnxN8WUCLue_K0INyDmfhBfmInX54Q0eDLRQIRwcU1RNJ-qEThY_heHooyyyDceACZPJ41eK1ZzaV5XlO9hmyp5T6Mx1d5nD7FCtm8Lcx8PG_WHNYiP3iTsIX8nnUiDxdphKOua4FExacwnCZ-u3c7K6szyRKlCgnOL5FPwaurSsAsES_UHDHh00kMpAWFlyFv2MvRh4cBhIou8rdEyeZQ0Y"/>
+        </div>
+        <div class="absolute inset-0 wood-gradient flex flex-col justify-end p-8">
+          <h3 class="font-serif text-[32px] font-medium text-[#F5F5F5] mb-2 uppercase">Laminates</h3>
+          <div class="w-12 h-0.5 bg-[#C9A84C] group-hover:w-24 transition-all duration-500"></div>
+          <p class="mt-4 text-sm text-[#d0c5b2] opacity-0 group-hover:opacity-100 transition-opacity duration-500">Exquisite surfaces for modern minimalist living.</p>
+        </div>
+      </div>
+      <div class="group relative bg-[#242424] border border-[#8B5E3C]/30 overflow-hidden transition-transform duration-300 reveal">
+        <div class="aspect-[4/5] w-full overflow-hidden">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIS9KJ3hOzyN1YVVnS2Uwajy6GHxakONPJKFUOMNAOWKvbDMMNLtlrJ_B7pCciLS-YGmpoLinyE-TWndGeZ9imDN5_wRnSPbIIMENL0kYWpxWsHftiS0usTa4RCEzAIJD76uyDg84Q48YebnzfrnD7-IrKS63dDSRD87lQ03dTindvsmP7uOYNrf1IyyE_-Ox_68gtzLWKQbswLsRaQz0x6ZnLRjQW9rQqhXrOxYZwzm0zQgOOxO0U4_TN-5bnDfkAVJjbkQvSGOM"/>
+        </div>
+        <div class="absolute inset-0 wood-gradient flex flex-col justify-end p-8">
+          <h3 class="font-serif text-[32px] font-medium text-[#F5F5F5] mb-2 uppercase">Adhesive</h3>
+          <div class="w-12 h-0.5 bg-[#C9A84C] group-hover:w-24 transition-all duration-500"></div>
+          <p class="mt-4 text-sm text-[#d0c5b2] opacity-0 group-hover:opacity-100 transition-opacity duration-500">Structural integrity that bonds for generations.</p>
+        </div>
+      </div>
+      <div class="group relative bg-[#242424] border border-[#8B5E3C]/30 overflow-hidden transition-transform duration-300 reveal">
+        <div class="aspect-[4/5] w-full overflow-hidden">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZoUPk839H8Q83pO3a4_7trVnwFRvT5Gn_W_COjTvj7AFcN7Xvl8Q1D1e_Xjo4T_ku_d_OQ2jZVQYimtHeFNq6wucoLNATnBTjjMj5tbIyzYTtjQ5X5CTFk7kvpuGpCUnAUpgk6nC8m87m0KTiYkS9ga35Pue46c7aJUYzX0dqhUhlGr49hI2yrqqL3j4WSBI7xq8hLRh-GJxEbkXUj6M4jmkkKUB3x0eR9UrG8mQAGcEb_DIDOXNjHYpwmhmy1C6uke6ee65DDeU"/>
+        </div>
+        <div class="absolute inset-0 wood-gradient flex flex-col justify-end p-8">
+          <h3 class="font-serif text-[32px] font-medium text-[#F5F5F5] mb-2 uppercase">Hardware</h3>
+          <div class="w-12 h-0.5 bg-[#C9A84C] group-hover:w-24 transition-all duration-500"></div>
+          <p class="mt-4 text-sm text-[#d0c5b2] opacity-0 group-hover:opacity-100 transition-opacity duration-500">Precision-engineered details for tactile luxury.</p>
+        </div>
+      </div>
+      <div class="group relative bg-[#242424] border border-[#8B5E3C]/30 overflow-hidden transition-transform duration-300 reveal">
+        <div class="aspect-[4/5] w-full overflow-hidden">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5FxxPCYcRTXPkPxZ6OK1AIwnghejip-ztY-l4TpCbEKB7dA1CdiO-t5yJ2stc0eeH2cRhQROljnjZ7HbNVZWtm735T2kSIxbpwZu3O1kHfm78cll1NH9bYXIAXdmj559f8LyYG6hI85KdaVJW4AtpwhW7XuCS7gGPdPkd5duKBmlu3nOfHhNdGBFMZXn5V-QUqlgn7dOA2irI7zK6pE5m1exqOgEj3KJh-fforIgrWkB1qkNAjVj-DtCUe2dVgF-xGgx-RkLqF-w"/>
+        </div>
+        <div class="absolute inset-0 wood-gradient flex flex-col justify-end p-8">
+          <h3 class="font-serif text-[32px] font-medium text-[#F5F5F5] mb-2 uppercase">Photo Binding</h3>
+          <div class="w-12 h-0.5 bg-[#C9A84C] group-hover:w-24 transition-all duration-500"></div>
+          <p class="mt-4 text-sm text-[#d0c5b2] opacity-0 group-hover:opacity-100 transition-opacity duration-500">Preserving legacies with artisan bookbinding techniques.</p>
+        </div>
+      </div>
+      <div class="group relative bg-[#242424] border border-[#8B5E3C]/30 overflow-hidden transition-transform duration-300 reveal">
+        <div class="aspect-[4/5] w-full overflow-hidden">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6ddNYyjL4oaPve-Y8uDXobHx_2vydnry62HjhuErnYGyZ9ZL_0N7Z0Z5rjmuSnemyiW9LGXNUxwz1p7UngMz-jHisYVKYRePWkC5uNXK4I4WUZE_g45lYQ9RDMyWqggnYdzPK6iWO05WPaM9EyrjkNXTNXP1_msChoNQuEwiFUmg2gfnRcjWegjVahWEDZUCuGd4Q1wmqpLgq_x0EaZv0eTathavzNfnm9P8LLivMS7VrRy9zhDNnZp_eGPU-HNIfA48KY3CxydI"/>
+        </div>
+        <div class="absolute inset-0 wood-gradient flex flex-col justify-end p-8">
+          <h3 class="font-serif text-[32px] font-medium text-[#F5F5F5] mb-2 uppercase">Wallpaper</h3>
+          <div class="w-12 h-0.5 bg-[#C9A84C] group-hover:w-24 transition-all duration-500"></div>
+          <p class="mt-4 text-sm text-[#d0c5b2] opacity-0 group-hover:opacity-100 transition-opacity duration-500">Transformative wall coverings for curated spaces.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT PAGE (LEGACY) -->
+<div id="about" class="page">
+  <section class="relative h-[618px] flex items-center justify-center overflow-hidden reveal">
+    <div class="absolute inset-0 z-0">
+      <img class="w-full h-full object-cover opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWZRcQ2heVBG_d509sguR9wY3QAJIdTHzYKK1fxrOZNRG6xQKNqe_rYZGCgZFfxrKBDKBesfDdfQZDJG0OaVNke4AS-jS5ynE94Ug4xYCf68H3nKuH_6GBrzY8XvpRUHjCZ0DZkCjYtIl7JOFn38HmiF2g1-1PHw8DJ0JWZULUNatCkuW9tAKdv16PiX_A7vk9YD76CobCdp6fgMoJy7igR5dLmuJ5LQEK9Z22Cixhhv0Qh9-3H9FXMGx01gTM-gfWeD4i1jvFDOE"/>
+      <div class="absolute inset-0 bg-gradient-to-b from-[#131313]/20 via-[#131313]/60 to-[#131313]"></div>
+    </div>
+    <div class="relative z-10 text-center px-6 max-w-4xl">
+      <span class="text-xs font-semibold tracking-[0.3em] text-[#e6c364] uppercase mb-6 block">ESTABLISHED ARTISANSHIP</span>
+      <h1 class="font-serif text-[64px] font-bold text-[#e5e2e1] mb-8 leading-[1.1]">Our Legacy of Excellence</h1>
+      <div class="w-24 h-1 bg-[#c9a84c] mx-auto"></div>
+    </div>
+  </section>
+
+  <!-- The Jeet Story Section -->
+  <section class="py-20 px-8 max-w-7xl mx-auto reveal">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+      <div class="relative">
+        <div class="border border-[#8B5E3C]/30 p-4 relative z-10">
+          <img class="w-full grayscale contrast-125 hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUWa_mOhvtepYH_fHUuYf-8rqgIkJNHH_6yGt53GhnwCjmUOj6CRtB8KVE1PVFv760lB77mAGdOu3EpsyWPhkMLLEo8JNN-Kvbvyv3RDiEofFh9mLnP3uF2XfdVfMGXeRGelM7i4v8gB3o4c-270MsdjBiKpC9OLgnIu_3hOtHUFEFacmi4jb7xmoElRUHGifAu25cNrqsNiqo5IsE6OnPUA_M27DX-LlQeKmtGzY7t4beZTSzmUl-LJ7eiNF9eefX6-qvWdFXAo8"/>
+        </div>
+        <div class="absolute -bottom-8 -right-8 w-48 h-48 bg-[#653d1e]/10 -z-0"></div>
+      </div>
+      <div class="space-y-8">
+        <span class="text-xs font-semibold tracking-[0.15em] text-[#99907e] uppercase">Chapter One</span>
+        <h2 class="font-serif text-[48px] font-semibold text-[#e5e2e1] leading-[1.2]">The Jeet Story</h2>
+        <p class="text-lg text-[#d0c5b2] leading-[1.6]">Rooted in the heart of West Bengal, Jeet Plywood has emerged as the definitive authority on premium timber and surfacing materials. For decades, we have curated a legacy of uncompromising quality, serving the most discerning architects and interior designers across <span class="text-[#e6c364]">Mukundapur and Kolkata</span>.</p>
+        <p class="text-base text-[#d0c5b2]/80 leading-[1.6]">Our journey began with a singular focus: to source the finest raw materials and refine them into architectural masterpieces. Today, our presence in Mukundapur stands as a testament to our commitment to durability, aesthetics, and the raw beauty of natural wood.</p>
+        <div class="pt-4">
+          <button onclick="showPage('home');setTimeout(()=>document.getElementById('contact-section').scrollIntoView({behavior:'smooth'}),100)" class="bg-[#e6c364] text-[#3d2e00] font-medium text-sm px-10 py-4 uppercase tracking-[0.05em] hover:bg-[#c9a84c] transition-colors">Our Process</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="bg-[#1c1b1b] py-20 reveal">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="text-center mb-20">
+        <h2 class="font-serif text-[48px] font-semibold text-[#e5e2e1] leading-[1.2]">Why Choose Us</h2>
+        <div class="w-16 h-[2px] bg-[#e6c364] mx-auto mt-6"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="group border-l border-[#8B5E3C]/20 pl-8 py-4 hover:border-[#e6c364] transition-colors duration-500">
+          <span class="material-symbols-outlined text-[#e6c364] text-4xl mb-6">verified</span>
+          <h3 class="font-serif text-[32px] font-medium text-[#C9A84C] mb-4">Years of Trust</h3>
+          <p class="text-base text-[#d0c5b2] leading-[1.6]">A multi-generational commitment to reliability. Our reputation is built into the foundations of Kolkata's most prestigious landmarks.</p>
+        </div>
+        <div class="group border-l border-[#8B5E3C]/20 pl-8 py-4 hover:border-[#e6c364] transition-colors duration-500">
+          <span class="material-symbols-outlined text-[#e6c364] text-4xl mb-6">workspace_premium</span>
+          <h3 class="font-serif text-[32px] font-medium text-[#C9A84C] mb-4">Premium Quality</h3>
+          <p class="text-base text-[#d0c5b2] leading-[1.6]">Every sheet of plywood undergoes rigorous stress tests. We offer materials that resist time, moisture, and the elements.</p>
+        </div>
+        <div class="group border-l border-[#8B5E3C]/20 pl-8 py-4 hover:border-[#e6c364] transition-colors duration-500">
+          <span class="material-symbols-outlined text-[#e6c364] text-4xl mb-6">sell</span>
+          <h3 class="font-serif text-[32px] font-medium text-[#C9A84C] mb-4">Best Local Prices</h3>
+          <p class="text-base text-[#d0c5b2] leading-[1.6]">Luxury shouldn't be inaccessible. We leverage our direct sourcing network to provide unrivaled value in the Kolkata market.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-[#1A1A1A] border-t border-[#8B5E3C]/30 py-16 mt-auto">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-7xl mx-auto">
+    <div class="col-span-1 md:col-span-2">
+      <span class="text-lg font-serif text-[#C9A84C] tracking-[0.2em] uppercase mb-6 block">JEET PLYWOOD</span>
+      <p class="font-serif text-sm tracking-wide text-stone-400 leading-loose max-w-sm mb-8">Crafting the foundation of luxury. We provide the raw elements for the world's most refined architectural visions.</p>
+      <div class="flex gap-4">
+        <span class="material-symbols-outlined text-[#C9A84C] cursor-pointer hover:opacity-80 transition-opacity">share</span>
+        <span class="material-symbols-outlined text-[#C9A84C] cursor-pointer hover:opacity-80 transition-opacity">mail</span>
+        <span class="material-symbols-outlined text-[#C9A84C] cursor-pointer hover:opacity-80 transition-opacity">call</span>
+      </div>
+    </div>
+    <div class="col-span-1">
+      <h4 class="text-xs font-semibold tracking-[0.15em] text-[#C9A84C] uppercase mb-6">Collections</h4>
+      <ul class="space-y-4 font-serif text-sm tracking-wide text-stone-400">
+        <li><button onclick="showPage('products')" class="hover:text-[#F5F5F5] transition-colors">Exotic Veneers</button></li>
+        <li><button onclick="showPage('products')" class="hover:text-[#F5F5F5] transition-colors">Marine Grade</button></li>
+        <li><button onclick="showPage('products')" class="hover:text-[#F5F5F5] transition-colors">Architectural Panels</button></li>
+      </ul>
+    </div>
+    <div class="col-span-1">
+      <h4 class="text-xs font-semibold tracking-[0.15em] text-[#C9A84C] uppercase mb-6">Company</h4>
+      <ul class="space-y-4 font-serif text-sm tracking-wide text-stone-400">
+        <li><button onclick="showPage('about')" class="hover:text-[#F5F5F5] transition-colors">Legacy</button></li>
+        <li><button class="hover:text-[#F5F5F5] transition-colors">Sustainability</button></li>
+        <li><button class="hover:text-[#F5F5F5] transition-colors">Showrooms</button></li>
+        <li><button class="hover:text-[#F5F5F5] transition-colors">Architect Portal</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="mt-16 pt-8 border-t border-[#8B5E3C]/10 text-center">
+    <p class="font-serif text-[10px] tracking-[0.3em] text-[#C9A84C] uppercase">© 2025 JEET PLYWOOD. RAW REFINEMENT IN EVERY GRAIN.</p>
+  </div>
+</footer>
+
+<script>
+  function showPage(pageId) {
+    document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+    document.getElementById(pageId).classList.add('active');
+    window.scrollTo(0, 0);
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.classList.remove('text-[#C9A84C]', 'border-b', 'border-[#C9A84C]', 'pb-1');
+      link.classList.add('text-[#F5F5F5]/80');
+      const t = link.textContent.toLowerCase();
+      if (t === pageId || (pageId === 'products' && t === 'collection') || (pageId === 'about' && t === 'legacy')) {
+        link.classList.remove('text-[#F5F5F5]/80');
+        link.classList.add('text-[#C9A84C]', 'border-b', 'border-[#C9A84C]', 'pb-1');
+      }
+    });
+    initReveals();
+  }
+
+  const navOverlay = document.getElementById('nav-overlay');
+  function openNav() { navOverlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeNav() { navOverlay.classList.remove('open'); document.body.style.overflow = ''; }
+
+  function initReveals() {
+    const reveals = document.querySelectorAll('.page.active .reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(reveal => { reveal.classList.remove('visible'); observer.observe(reveal); });
+  }
+
+  window.addEventListener('scroll', () => {
+    const topbar = document.getElementById('topbar');
+    if (window.scrollY > 50) {
+      topbar.classList.add('bg-[#1A1A1A]/90', 'backdrop-blur-md');
+      topbar.classList.remove('bg-[#1A1A1A]');
+    } else {
+      topbar.classList.add('bg-[#1A1A1A]');
+      topbar.classList.remove('bg-[#1A1A1A]/90', 'backdrop-blur-md');
+    }
+  });
+
+  document.addEventListener('DOMContentLoaded', () => { initReveals(); showPage('home'); });
+</script>
+</body>
+</html>
